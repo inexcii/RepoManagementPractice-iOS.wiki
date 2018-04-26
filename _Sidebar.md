@@ -1,5 +1,5 @@
 # side bar page
 
-* [home](/)
+* [home]()
 
 # another side bar
