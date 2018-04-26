@@ -1,5 +1,5 @@
 # side bar page
 
-* [home](wiki)
+* [home](https://github.com/inexcii/RepoManagementPractice-iOS/wiki)
 
 # another side bar
